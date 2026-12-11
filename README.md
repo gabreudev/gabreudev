@@ -10,6 +10,12 @@
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-alves-621025241/)
   [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabreudev)
   <img src="https://komarev.com/ghpvc/?username=gabreudev&label=VISITAS&color=0e75b6&style=for-the-badge" alt="Contador de Visitas" />
+
+  <br/>
+
+  <a href="https://gemtec.com.br">
+    <img src="./assets/gemtec-logo.png" width="220" alt="GemTec" />
+  </a>
 </div>
 
 ---
